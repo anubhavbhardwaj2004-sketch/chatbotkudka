@@ -23,7 +23,7 @@ const Search = () => {
           contents: [
             {
               parts: [
-                { text: searchTerm }
+                { text: searchTerm } 
               ]
             }
           ]
@@ -47,20 +47,21 @@ const Search = () => {
     <div>
       <form className="search-bar" onSubmit={handleSubmit}>
 
-        <input
+        <input 
+        className='i'
           type="text"
           placeholder="Search kar le Bhai ..."
           value={searchTerm}
           onChange={(e) => setSearchTerm(e.target.value)}
         />
 
-        <button id='submit' type="submit">Search</button>
+        <button  className='b'   id='submit' type="submit">Search</button>
 
-        <button onClick={reset} type="reset">Reset</button>
+        <button className='r' onClick={reset} type="reset">Reset</button>
 
       </form>
 
-      <h1>Your answer is here </h1>
+      <h1>Your answer is here</h1>
       <br></br>
       <div className='p'><p>{answer}</p></div>
     </div>

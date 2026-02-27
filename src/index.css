@@ -57,3 +57,20 @@ justify-content: center;
 text-align: center;
 display: flex;
 }
+.t{
+color:whitesmoke;
+}
+.b{
+
+margin-left: -17px; 
+border-radius: 20px;
+}
+.r{
+margin-left: 7px;
+border-radius: 20px; 
+}
+.i{
+border-radius: 20px;
+color: whitesmoke;
+margin-right: 20px;
+}
